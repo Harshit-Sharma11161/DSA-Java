@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0046-permutations) |
 | [0063-unique-paths-ii](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0198-house-robber](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0198-house-robber) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0542-01-matrix) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0198-house-robber) |
