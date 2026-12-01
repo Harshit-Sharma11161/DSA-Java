@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0120-triangle) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0062-unique-paths) |
 ## String
 |  |
 | ------- |
@@ -190,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0700-search-in-a-binary-search-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
