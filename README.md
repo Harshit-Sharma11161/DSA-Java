@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0110-balanced-binary-tree) |
 | [0130-surrounded-regions](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0200-number-of-islands) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0100-same-tree) |
 | [0130-surrounded-regions](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0207-course-schedule) |
@@ -174,12 +176,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0110-balanced-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0110-balanced-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0700-search-in-a-binary-search-tree) |
