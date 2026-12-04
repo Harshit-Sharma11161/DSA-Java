@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0207-course-schedule) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0684-redundant-connection) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0110-balanced-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0110-balanced-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0700-search-in-a-binary-search-tree) |
 ## String Matching
@@ -203,4 +206,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0062-unique-paths) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshit-Sharma11161/DSA-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
